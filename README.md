@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Durvesh24/MyLeets/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Durvesh24/MyLeets/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Durvesh24/MyLeets/tree/master/0136-single-number) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Durvesh24/MyLeets/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/Durvesh24/MyLeets/tree/master/0152-maximum-product-subarray) |
 | [0204-count-primes](https://github.com/Durvesh24/MyLeets/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Durvesh24/MyLeets/tree/master/0268-missing-number) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/Durvesh24/MyLeets/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/Durvesh24/MyLeets/tree/master/0066-plus-one) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Durvesh24/MyLeets/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0172-factorial-trailing-zeroes](https://github.com/Durvesh24/MyLeets/tree/master/0172-factorial-trailing-zeroes) |
 | [0202-happy-number](https://github.com/Durvesh24/MyLeets/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/Durvesh24/MyLeets/tree/master/0204-count-primes) |
@@ -381,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Durvesh24/MyLeets/tree/master/0020-valid-parentheses) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Durvesh24/MyLeets/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Durvesh24/MyLeets/tree/master/0155-min-stack) |
 | [0682-baseball-game](https://github.com/Durvesh24/MyLeets/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Durvesh24/MyLeets/tree/master/0739-daily-temperatures) |

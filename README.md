@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/Durvesh24/MyLeets/tree/master/0485-max-consecutive-ones) |
 | [0561-array-partition](https://github.com/Durvesh24/MyLeets/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Durvesh24/MyLeets/tree/master/0628-maximum-product-of-three-numbers) |
+| [0636-exclusive-time-of-functions](https://github.com/Durvesh24/MyLeets/tree/master/0636-exclusive-time-of-functions) |
 | [0643-maximum-average-subarray-i](https://github.com/Durvesh24/MyLeets/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/Durvesh24/MyLeets/tree/master/0645-set-mismatch) |
 | [0682-baseball-game](https://github.com/Durvesh24/MyLeets/tree/master/0682-baseball-game) |
@@ -385,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Durvesh24/MyLeets/tree/master/0020-valid-parentheses) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Durvesh24/MyLeets/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Durvesh24/MyLeets/tree/master/0155-min-stack) |
+| [0636-exclusive-time-of-functions](https://github.com/Durvesh24/MyLeets/tree/master/0636-exclusive-time-of-functions) |
 | [0682-baseball-game](https://github.com/Durvesh24/MyLeets/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Durvesh24/MyLeets/tree/master/0739-daily-temperatures) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Durvesh24/MyLeets/tree/master/1441-build-an-array-with-stack-operations) |

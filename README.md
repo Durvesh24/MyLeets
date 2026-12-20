@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Durvesh24/MyLeets/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0041-first-missing-positive](https://github.com/Durvesh24/MyLeets/tree/master/0041-first-missing-positive) |
 | [0066-plus-one](https://github.com/Durvesh24/MyLeets/tree/master/0066-plus-one) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Durvesh24/MyLeets/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/Durvesh24/MyLeets/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Durvesh24/MyLeets/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Durvesh24/MyLeets/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -384,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Durvesh24/MyLeets/tree/master/0020-valid-parentheses) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Durvesh24/MyLeets/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Durvesh24/MyLeets/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Durvesh24/MyLeets/tree/master/0155-min-stack) |
 | [0636-exclusive-time-of-functions](https://github.com/Durvesh24/MyLeets/tree/master/0636-exclusive-time-of-functions) |
@@ -393,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Durvesh24/MyLeets/tree/master/0084-largest-rectangle-in-histogram) |
 | [0739-daily-temperatures](https://github.com/Durvesh24/MyLeets/tree/master/0739-daily-temperatures) |
 ## Merge Sort
 |  |
@@ -406,4 +409,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Durvesh24/MyLeets/tree/master/0020-valid-parentheses) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Durvesh24/MyLeets/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
